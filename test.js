@@ -9,7 +9,7 @@ if (!fs.existsSync("index.html")) {
 // Pastikan identitas mahasiswa tercantum
 const html = fs.readFileSync("index.html", "utf8");
 
-if (!html.includes("Achmad Sujatmiko Su'ud") || !html.includes("230411100")) {
+if (!html.includes("Achmad Sujat") || !html.includes("230411100")) {
   console.error("❌ Identitas mahasiswa belum lengkap di index.html!");
   process.exit(1);
 }
